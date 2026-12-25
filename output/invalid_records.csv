@@ -1,0 +1,10 @@
+Order_ID,Date,Product,Category,Quantity,Unit_Price,Region,Discount,Order_Status,Error
+1011,2026-01-11,Mobile,Electronics,-2,25000,East,5,Completed,Invalid quantity
+1012,2026-01-12,Mouse,Accessories,,500,West,0,Completed,Missing values
+1013,2026-01-13,Laptop,Electronics,2,abc,South,10,Completed,[<class 'decimal.ConversionSyntax'>]
+1016,2026-02-01,Laptop,Electronics,1,55000,South,10,Cancelled,Order Cancelled
+1017,2026-02-02,Mobile,Electronics,2,25000,North,5,Returned,Order Returned
+1001,2026-01-01,Laptop,Electronics,2,55000,South,10,Completed,Duplicate order
+1021,invalid-date,Mobile,Electronics,1,25000,North,5,Completed,time data 'invalid-date' does not match format '%d/%m/%Y'
+1022,2026-02-07,Mouse,Accessories,5,500,East,110,Completed,Invalid discount
+1023,2026-02-08,Monitor,Electronics,2,15000,West,5,Unknown,Invalid order status
